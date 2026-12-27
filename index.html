@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="th">
 <head>
@@ -12,13 +13,16 @@
 
     <meta name="author" content="ผู้จัดทำโครงงาน">
 
-    <link rel="canonical" href="https://phi-topaz.vercel.app/">
+    <link rel="canonical" href="https://1fjstwfyh-g5c58q20u-pon-4dc1.vercel.app/">
 
     <meta property="og:title" content="เว็บแปลภาษาไทยเป็นภาษากะเหรี่ยงสะกอ">
     <meta property="og:description" content="เรียนรู้และแปลภาษาไทยเป็นภาษากะเหรี่ยงสะกอ">
-    <meta property="og:url" content="https://phi-topaz.vercel.app/">
+    <meta property="og:url" content="https://1fjstwfyh-g5c58q20u-pon-4dc1.vercel.app/">
     <meta property="og:type" content="website">
-<meta name="google-site-verification" content="9tY7oeE-nRXW7M2JKRvsOsjepBZ-6OF9Y8x13njgUfg" />    <style>
+
+    <meta name="google-site-verification" content="9tY7oeE-nRXW7M2JKRvsOsjepBZ-6OF9Y8x13njgUfg">
+
+    <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #f4f7f6;
@@ -28,6 +32,7 @@
             min-height: 100vh;
             margin: 0;
         }
+
         .container {
             background-color: #ffffff;
             padding: 30px;
@@ -36,18 +41,21 @@
             width: 100%;
             max-width: 500px;
         }
+
         h1 {
             text-align: center;
             color: #2c3e50;
             font-size: 24px;
             margin-bottom: 20px;
         }
+
         label {
             font-weight: bold;
             color: #34495e;
             display: block;
             margin-bottom: 5px;
         }
+
         select, textarea, button {
             width: 100%;
             padding: 12px;
@@ -57,10 +65,12 @@
             box-sizing: border-box;
             font-size: 16px;
         }
+
         textarea {
             resize: vertical;
             height: 100px;
         }
+
         button {
             background-color: #27ae60;
             color: white;
@@ -69,9 +79,11 @@
             cursor: pointer;
             transition: background-color 0.3s;
         }
+
         button:hover {
             background-color: #219150;
         }
+
         .result-box {
             background-color: #eef2f3;
             padding: 15px;
@@ -79,12 +91,14 @@
             min-height: 80px;
             border-left: 5px solid #27ae60;
         }
+
         .karen-text {
             font-size: 22px;
             color: #16a085;
             font-weight: bold;
             margin: 0;
         }
+
         .pronounce-text {
             font-size: 14px;
             color: #7f8c8d;
@@ -92,27 +106,33 @@
         }
     </style>
 </head>
+
 <body>
 
 <div class="container">
+
     <h1>ไทย ↔ กะเหรี่ยง</h1>
 
     <label for="direction">เลือกแปล:</label>
+
     <select id="direction">
         <option value="th-to-ksw">ไทย เป็น กะเหรี่ยง</option>
         <option value="ksw-to-th">กะเหรี่ยง เป็น ไทย</option>
     </select>
 
     <label for="inputText">พิมพ์คำที่ต้องการแปล:</label>
+
     <textarea id="inputText" placeholder="เช่น กินข้าว, กินน้ำ, ..."></textarea>
 
     <button id="translateBtn">แปลภาษา</button>
 
     <label>คำแปล:</label>
+
     <div class="result-box" id="resultBox">
         <p class="karen-text" id="outputText">รอการแปล...</p>
         <p class="pronounce-text" id="pronounceText"></p>
     </div>
+
 </div>
 
 <script src="script.js"></script>
